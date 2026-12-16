@@ -1,0 +1,7 @@
+# derlenmiş binary
+/bin/
+/lexify-api
+
+# yerel ortam
+.env
+.env.*
